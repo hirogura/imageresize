@@ -1,0 +1,11 @@
+{
+  "watch_folder": "/opt/lxd-data/images",
+  "output_folder": "/opt/lxd-data/images-resize",
+  "resize_width": 1024,
+  "resize_height": 1024,
+  "keep_aspect_ratio": true,
+  "output_suffix": "",
+  "extensions": [".jpg", ".jpeg", ".png"],
+  "enabled": false,
+  "port": 3324
+}

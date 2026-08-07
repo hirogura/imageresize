@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 仮想環境
+venv/
+
+# 実行時設定（ローカルのフォルダパス等を含むため push しない）
+config.json
+
+# シークレット / 認証情報
+.env
+*.env
+*.pem
+*.key
+*credentials*
+
+# データベース（個人情報を含む可能性があるため push しない）
+*.db
+*.sqlite
+*.sqlite3
+
+# ログ
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# その他
+*.bak
+*.tmp
+backup-*/
