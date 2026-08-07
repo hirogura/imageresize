@@ -107,4 +107,8 @@ venv/bin/pip install Pillow watchdog flask
 venv/bin/python app.py
 ```
 
+## ライセンス
+
+このプロジェクトは [MIT License](LICENSE) の下で公開されています。
+
 変更を加える場合はローカルのブランチで開発し、GitHub の `main` ブランチへマージしてください。インストールスクリプトは `main` ブランチの内容を取得します。
